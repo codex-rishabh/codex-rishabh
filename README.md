@@ -10,7 +10,9 @@
 
 ## 🐍 MY CONTRIBUTION SNAKE
 
-<img src="https://raw.githubusercontent.com/codex-rishabh/codex-rishabh/output/github-contribution-grid-snake.svg" width="100%" />
+<p align="center">
+  <img src="https://raw.githubusercontent.com/codex-rishabh/codex-rishabh/output/github-snake.svg" width="100%" alt="GitHub Contribution Snake">
+</p>
 
 ---
 
@@ -55,6 +57,3 @@
 ### ⚡ KEEP CODING • KEEP CREATING ⚡
 
 </div>
-## 🐍 My Contribution Snake
-
-![GitHub Snake](https://raw.githubusercontent.com/codex-rishabh/codex-rishabh/output/github-snake.svg)

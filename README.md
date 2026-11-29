@@ -55,3 +55,6 @@
 ### ⚡ KEEP CODING • KEEP CREATING ⚡
 
 </div>
+## 🐍 My Contribution Snake
+
+![GitHub Snake](https://raw.githubusercontent.com/codex-rishabh/codex-rishabh/output/github-snake.svg)
